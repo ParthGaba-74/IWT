@@ -1,0 +1,24 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Submitted By: Parth Gaba (Roll No.: 2610990401 | Group: G11 | Semester: 1st)
+Submitted To: Dr. Aman Kumar, Assistant Professor, CSE, Chitkara University, Punjab, India
+
+================================================================================
+Experiment 19: Student Portal Interface using Bootstrap
+Topic Area: Bootstrap Components
+Source Code File(s): index.html
+================================================================================
+
+AIM:
+Build a student portal interface using a Bootstrap navbar, responsive navigation, cards, grid columns, buttons and a form.
+
+CONCEPT:
+Bootstrap components provide ready-made styles and responsive behaviour. The navbar collapse script allows the navigation menu to open and close on smaller screens.
+
+PROCEDURE:
+1. Add the Bootstrap CSS and JavaScript bundle.
+2. Create a responsive navigation bar.
+3. Display course cards in a grid.
+4. Add a contact/login form and test the required fields.
+
+NOTES & EXPECTED RESULT:
+The portal displays a responsive navbar, course cards and a contact/login form.

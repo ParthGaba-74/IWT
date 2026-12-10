@@ -1,0 +1,24 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Submitted By: Parth Gaba (Roll No.: 2610990401 | Group: G11 | Semester: 1st)
+Submitted To: Dr. Aman Kumar, Assistant Professor, CSE, Chitkara University, Punjab, India
+
+================================================================================
+Experiment 08: Online Course Webpage with Meta Tags and SEO
+Topic Area: Metadata & SEO
+Source Code File(s): index.html
+================================================================================
+
+AIM:
+Prepare an online course webpage using a page title, meta tags, favicon, semantic elements and basic search-engine information.
+
+CONCEPT:
+Metadata is placed inside the head element. The title appears in the browser tab, while description and author provide information about the page. A favicon identifies the site in the browser tab.
+
+PROCEDURE:
+1. Add the character encoding and viewport settings.
+2. Write a clear title and description for the course.
+3. Set the author name and link a favicon file.
+4. Organize the course information with semantic HTML elements.
+
+NOTES & EXPECTED RESULT:
+The course page has an informative browser title, metadata, a favicon reference and semantic content sections prepared by Parth Gaba.

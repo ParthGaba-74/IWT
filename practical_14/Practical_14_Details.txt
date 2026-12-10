@@ -1,0 +1,24 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Submitted By: Parth Gaba (Roll No.: 2610990401 | Group: G11 | Semester: 1st)
+Submitted To: Dr. Aman Kumar, Assistant Professor, CSE, Chitkara University, Punjab, India
+
+================================================================================
+Experiment 14: Responsive Food Menu using Flexbox
+Topic Area: CSS Flexbox
+Source Code File(s): index.html
+================================================================================
+
+AIM:
+Create a responsive food menu using Flexbox alignment, spacing, direction, wrapping and flexible item sizing.
+
+CONCEPT:
+Flexbox arranges items along a row or column. flex-wrap allows items to move to a new line when space is limited, while gap controls the spacing between them.
+
+PROCEDURE:
+1. Create a menu container and several menu items.
+2. Set display to flex and use row direction.
+3. Enable wrapping and set a gap between items.
+4. Resize the browser to observe the items rearranging.
+
+NOTES & EXPECTED RESULT:
+The menu cards line up in rows on wider screens and wrap onto additional rows when the available width decreases.

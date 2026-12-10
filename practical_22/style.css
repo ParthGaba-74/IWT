@@ -1,0 +1,6 @@
+/* File: style.css */
+body { font-family: Arial, sans-serif; text-align: center; background-color: #f1f5f6; color: #263238; padding: 2rem; line-height: 1.6; }
+header { border-bottom: 2px solid #b6c5ca; margin-bottom: 16px; }
+nav { margin: 18px 0; }
+a { color: #315d75; font-weight: bold; }
+ul { list-style-position: inside; }

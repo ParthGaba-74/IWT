@@ -1,0 +1,23 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Submitted By: Parth Gaba (Roll No.: 2610990401 | Group: G11 | Semester: 1st)
+Submitted To: Dr. Aman Kumar, Assistant Professor, CSE, Chitkara University, Punjab, India
+
+================================================================================
+Experiment 02: Personal Profile Webpage using HTML5
+Topic Area: HTML5 Basics
+Source Code File(s): index.html
+================================================================================
+
+AIM:
+Create a personal profile page using the basic HTML5 structure, headings, paragraphs, text-formatting tags, comments and hyperlinks.
+
+CONCEPT:
+HTML gives a webpage its structure. Headings describe sections, paragraphs hold text, formatting elements add meaning, and anchor elements connect to other pages.
+
+PROCEDURE:
+1. Create a file named index.html.
+2. Add the HTML document structure and profile information.
+3. Open the file in a browser and test both hyperlinks.
+
+NOTES & EXPECTED RESULT:
+The profile page displays student details for Parth Gaba, formatted text, and working external links.

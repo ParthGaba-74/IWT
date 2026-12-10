@@ -1,0 +1,25 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Submitted By: Parth Gaba (Roll No.: 2610990401 | Group: G11 | Semester: 1st)
+Submitted To: Dr. Aman Kumar, Assistant Professor, CSE, Chitkara University, Punjab, India
+
+================================================================================
+Experiment 24: Mini Project — Responsive Student Tech Club Website
+Topic Area: Integrated Mini Project
+Source Code File(s): index.html
+================================================================================
+
+AIM:
+Develop a responsive website integrating HTML5, CSS3, Bootstrap, form validation, testing and deployment concepts.
+
+CONCEPT:
+The mini project combines a responsive navigation bar, a hero section, Bootstrap cards, an image and a validated join form. Bootstrap handles the grid and common components, while a small CSS file adds the project-specific appearance.
+
+PROCEDURE:
+1. Create index.html and style.css in one project folder.
+2. Keep the image file tech-club.jpg in the same folder.
+3. Open the page and test the navbar, section links and form validation.
+4. Check the layout at phone, tablet and desktop widths.
+5. Upload the files to GitHub and enable GitHub Pages.
+
+NOTES & EXPECTED RESULT:
+Project checks: [ ] Image added [ ] Navbar tested [ ] Form validation tested [ ] Mobile layout checked [ ] GitHub Pages link added. Expected result: The mini project combines Bootstrap navigation and cards with a responsive hero section, image, validated form and custom CSS.

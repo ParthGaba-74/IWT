@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Cards - Box Model</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 20px; }
+    h1 { text-align: center; color: #1f3a68; }
+    .products { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+    .product-card { width: 260px; padding: 16px; margin: 10px; border: 2px solid #cbd5e1; background-color: #ffffff; border-radius: 6px; }
+    .price { font-weight: bold; color: #163a66; }
+  </style>
+</head>
+<body>
+  <h1>Product Cards</h1>
+  <div class="products">
+    <div class="product-card">
+      <h2>Smart Watch</h2>
+      <p>Track your activity and stay connected.</p>
+      <p class="price">Rs. 2,499</p>
+    </div>
+    <div class="product-card">
+      <h2>Wireless Headphones</h2>
+      <p>Clear audio with comfortable ear cushions.</p>
+      <p class="price">Rs. 1,799</p>
+    </div>
+    <div class="product-card">
+      <h2>Mechanical Keyboard</h2>
+      <p>Tactile keys for coding and typing.</p>
+      <p class="price">Rs. 2,999</p>
+    </div>
+  </div>
+</body>
+</html>

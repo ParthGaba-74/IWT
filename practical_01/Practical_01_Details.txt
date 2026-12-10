@@ -1,0 +1,24 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Submitted By: Parth Gaba (Roll No.: 2610990401 | Group: G11 | Semester: 1st)
+Submitted To: Dr. Aman Kumar, Assistant Professor, CSE, Chitkara University, Punjab, India
+
+================================================================================
+Experiment 01: Client-Server Architecture and HTTP Requests / Responses
+Topic Area: HTTP & Network
+Source Code File(s): index.html
+================================================================================
+
+AIM:
+Explain the client-server model and observe an HTTP GET request and its response through browser Developer Tools.
+
+CONCEPT:
+A browser acts as a client. It sends an HTTP request to a server, and the server replies with a status code and data. In this activity, the fetch() function requests sample user data from a public testing API.
+
+PROCEDURE:
+1. Save the code as index.html and open it in a browser.
+2. Press F12 and select the Network tab.
+3. Click Load User Details (Send HTTP GET Request) and select the request to the users endpoint.
+4. Observe the request method, URL, status code, response headers and response data.
+
+NOTES & EXPECTED RESULT:
+Client (Chrome, Firefox, Edge) sends an HTTP request via DNS and TCP (port 80/443) to a server (Apache, Nginx, Node.js), which returns HTML/JSON. Expected result: The browser sends a GET request and displays the returned user name and email along with the HTTP status (Status: 200).

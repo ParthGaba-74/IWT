@@ -1,0 +1,24 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Submitted By: Parth Gaba (Roll No.: 2610990401 | Group: G11 | Semester: 1st)
+Submitted To: Dr. Aman Kumar, Assistant Professor, CSE, Chitkara University, Punjab, India
+
+================================================================================
+Experiment 12: CSS Selectors, Specificity and Inheritance
+Topic Area: Selectors & Cascade
+Source Code File(s): index.html
+================================================================================
+
+AIM:
+Demonstrate element, class, ID, attribute and combined selectors, together with CSS specificity and inheritance.
+
+CONCEPT:
+Selectors choose which HTML elements receive a style. When rules conflict, more specific selectors usually take priority. Some properties, such as font family and text colour, can also be inherited from a parent element.
+
+PROCEDURE:
+1. Create a profile card with a heading, details and a link.
+2. Apply element, class, ID, attribute and combined selectors.
+3. Compare the paragraph, class and ID colour rules to observe specificity.
+4. Notice which styles are inherited from the profile card.
+
+NOTES & EXPECTED RESULT:
+The profile card for Parth Gaba (Roll No.: 2610990401) demonstrates the different selector types, specificity rules and inheritance.

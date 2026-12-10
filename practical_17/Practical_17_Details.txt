@@ -1,0 +1,24 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Submitted By: Parth Gaba (Roll No.: 2610990401 | Group: G11 | Semester: 1st)
+Submitted To: Dr. Aman Kumar, Assistant Professor, CSE, Chitkara University, Punjab, India
+
+================================================================================
+Experiment 17: CSS Transforms, Transitions and Animations
+Topic Area: CSS Motion
+Source Code File(s): index.html
+================================================================================
+
+AIM:
+Apply CSS transforms, transitions and keyframe animations to page headings, images, buttons and cards.
+
+CONCEPT:
+A transform changes an element's position, size or angle. A transition makes a property change gradual, while a keyframe animation defines changes that happen over time.
+
+PROCEDURE:
+1. Create an image, button, card and animated circle.
+2. Apply a scale transform when the image is hovered.
+3. Add a transition to the button and card.
+4. Use @keyframes to animate the heading and circle.
+
+NOTES & EXPECTED RESULT:
+The webpage demonstrates a fading heading, image scaling, button movement, a card transform and a moving circle.
