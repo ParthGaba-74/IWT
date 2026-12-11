@@ -2,11 +2,9 @@ Subject: Introduction to Web Technologies (26CSE0106)
 Submitted By: Parth Gaba (Roll No.: 2610990401 | Group: G11 | Semester: 1st)
 Submitted To: Dr. Aman Kumar, Assistant Professor, CSE, Chitkara University, Punjab, India
 
-================================================================================
 Experiment 01: Client-Server Architecture and HTTP Requests / Responses
 Topic Area: HTTP & Network
 Source Code File(s): index.html
-================================================================================
 
 AIM:
 Explain the client-server model and observe an HTTP GET request and its response through browser Developer Tools.
