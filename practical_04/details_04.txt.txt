@@ -1,0 +1,18 @@
+Experiment 04: Course Information Webpage Using Lists, Tables, and Hyperlinks
+Topic Area: HTML5 Lists, Tables & Navigation
+
+AIM:
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+CONCEPT:
+HTML5 provides ordered lists and unordered lists that can be nested inside one another to organize sequential steps and subtopics, tables with headers and rows to present structured schedules, and anchor links for in-page section navigation and external reference links.
+
+PROCEDURE:
+
+1. Save the HTML5 course information code as practical4.html and open it in a web browser.
+2. Click the top navigation links for Roadmap, Modules & Topics, Class Schedule, and Resources to jump to each section.
+3. Review the ordered learning roadmap, nested module subtopics, and bordered course schedule table.
+4. Click the external reference links in the Resources section to verify they open properly.
+
+NOTES & EXPECTED RESULT:
+The browser displays the HTML5 Course Information page with top navigation, a numbered learning roadmap, nested lists under Foundations and Structured Content, a class schedule table, and external links. Expected result: Lists, nested sublists, table rows and columns, and navigation links render clearly and work as intended.

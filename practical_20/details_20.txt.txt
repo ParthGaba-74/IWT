@@ -1,0 +1,18 @@
+Experiment 20: Debugging and Validating a College Website Using Browser Developer Tools
+Topic Area: Debugging & Validation
+
+AIM:
+Identify and correct alignment issues, broken links, and HTML5 and CSS3 errors in a college webpage using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+CONCEPT:
+Browser Developer Tools help inspect computed styles, broken anchor targets, and layout behavior live, while HTML and CSS validation checks catch mismatched tags, missing metadata or alt attributes, invalid property values, and layout alignment flaws so the final page renders cleanly and conforms to web standards.
+
+PROCEDURE:
+
+1. Open the faulty college webpage in a web browser and use Browser Developer Tools to inspect the header, navigation bar, cards container, and section IDs.
+2. Identify the issues in the initial version, including typos in CSS property values, a mismatched heading tag, a broken anchor link target, missing alt text, and unaligned card layout styling.
+3. Apply the fixes to produce the corrected version with proper meta tags, valid CSS alignment and flex layout rules, matching anchor IDs, semantic sections, and alternative image text.
+4. Validate the updated HTML and CSS code using standard HTML and CSS validators and re-test navigation and card alignment in the browser.
+
+NOTES & EXPECTED RESULT:
+Comparing the initial page against the corrected page shows fixes for broken navigation linking, mismatched heading markup, invalid CSS values, missing image alt text, and card alignment. Expected result: The Admissions link jumps properly to the Admissions section, cards wrap and align cleanly, and the corrected HTML and CSS pass validation without errors.

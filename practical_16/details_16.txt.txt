@@ -1,0 +1,18 @@
+Experiment 16: Campus Notice Board Webpage Using CSS Pseudo-Classes and Pseudo-Elements
+Topic Area: CSS3 Pseudo-Classes & Pseudo-Elements
+
+AIM:
+Develop a webpage demonstrating CSS pseudo-classes and pseudo-elements using ::before and ::after to insert decorative and functional content without modifying the HTML markup.
+
+CONCEPT:
+Pseudo-classes target elements based on state or position such as :first-child, :nth-child(even), :hover, and :focus, while ::before and ::after pseudo-elements generate visual badges, icons, arrows, and required-field indicators directly from CSS using the content property.
+
+PROCEDURE:
+
+1. Save the campus notice board code as practical16.html and open it in a web browser.
+2. Observe the pin icon before the heading, year text after the heading, NEW badge after the first notice item, and alternating row shading on list items.
+3. Hover over the Subscribe for Alerts link to see the underline and trailing arrow, then click or focus inside the College Email input field to observe the border highlight and asterisk marker.
+4. Confirm that all added icons, badges, and indicators appear without extra text nodes in the HTML body.
+
+NOTES & EXPECTED RESULT:
+The browser renders the Student Notices card with three campus notices, a subscription link, and a College Email input field enhanced by pseudo-classes and pseudo-elements. Expected result: Decorative symbols, the NEW tag, hover/focus state changes, and the required asterisk render cleanly from CSS alone.

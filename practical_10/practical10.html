@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f6f9; margin: 20px; }
+    header, section, footer { background: #fff; border: 1px solid #ccc; padding: 12px; margin-bottom: 12px; }
+    h1, h2 { color: #1a3e72; margin-top: 0; }
+    nav a { color: #1a3e72; font-weight: bold; text-decoration: none; margin-right: 10px; }
+    a:focus, button:focus, input:focus, select:focus, textarea:focus { outline: 2px solid #000; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ccc; padding: 6px; text-align: left; }
+    label { display: block; font-weight: bold; margin-top: 8px; }
+    input, select, textarea { width: 100%; max-width: 300px; padding: 5px; }
+    button { background: #1a3e72; color: #fff; border: none; padding: 6px 12px; margin-top: 8px; cursor: pointer; }
+    #msg { color: #155724; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Student Portal</h1>
+    <nav aria-label="Main navigation">
+      <a href="#info">Dashboard</a>
+      <a href="#courses">Courses</a>
+      <a href="#help">Help Desk</a>
+    </nav>
+  </header>
+
+  <section id="info">
+    <h2>Welcome, Aarav Mehta</h2>
+    <img src="campus-badge.png" alt="College crest badge for Aarav Mehta" width="60" height="60">
+    <p>Attendance: <b>88%</b> | Fee Status: <b>Paid</b></p>
+    <button type="button" onclick="document.getElementById('msg').textContent='Admit card downloaded!'">Download Admit Card</button>
+    <p id="msg" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="courses">
+    <h2>Courses</h2>
+    <table>
+      <tr><th scope="col">Code</th><th scope="col">Subject</th></tr>
+      <tr><td>CS201</td><td>Data Structures</td></tr>
+      <tr><td>CS204</td><td>Web Technologies</td></tr>
+    </table>
+  </section>
+
+  <section id="help">
+    <h2>Help Desk</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('msg').textContent='Request submitted!'; this.reset();">
+      <label for="issue">Select Issue</label>
+      <select id="issue" required>
+        <option value="">-- Choose --</option>
+        <option value="leave">Leave</option>
+        <option value="certificate">Certificate</option>
+      </select>
+
+      <label for="email">College Email</label>
+      <input id="email" type="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="2" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <small>Northwood College Portal</small>
+  </footer>
+
+</body>
+</html>

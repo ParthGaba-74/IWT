@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Campus Notice Board</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      margin: 20px;
+    }
+
+    .board {
+      background: #ffffff;
+      border: 1px solid #cccccc;
+      border-radius: 6px;
+      padding: 16px;
+      max-width: 500px;
+    }
+
+    /* ::before and ::after add decorative & functional content */
+    h1 {
+      color: #1a3e72;
+      margin-top: 0;
+    }
+
+    h1::before {
+      content: "📌 ";
+    }
+
+    h1::after {
+      content: " • 2026";
+      font-size: 16px;
+      color: #666666;
+    }
+
+    /* Structural pseudo-classes (:first-child, :nth-child) */
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      padding: 8px;
+      border-bottom: 1px solid #eeeeee;
+    }
+
+    li:first-child {
+      font-weight: bold;
+      background-color: #eef4ff;
+    }
+
+    li:first-child::after {
+      content: " NEW";
+      color: #ffffff;
+      background-color: #dc2626;
+      font-size: 11px;
+      padding: 2px 5px;
+      border-radius: 3px;
+      margin-left: 6px;
+    }
+
+    li:nth-child(even) {
+      background-color: #f9fafb;
+    }
+
+    /* Interactive pseudo-classes (:hover, :focus) */
+    a {
+      color: #1a3e72;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a::after {
+      content: " →";
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    label::after {
+      content: " *";
+      color: red;
+    }
+
+    input {
+      padding: 6px;
+      margin-top: 4px;
+      border: 2px solid #cccccc;
+      border-radius: 4px;
+    }
+
+    input:focus {
+      border-color: #1a3e72;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="board">
+    <h1>Student Notices</h1>
+
+    <ul>
+      <li>Mid-Sem Exam Dates Out</li>
+      <li>Web Lab Timings Updated</li>
+      <li>Library Open Till 9 PM</li>
+    </ul>
+
+    <p><a href="#email">Subscribe for Alerts</a></p>
+
+    <label for="email">College Email</label><br>
+    <input id="email" type="email" placeholder="name@college.edu">
+  </div>
+
+</body>
+</html>

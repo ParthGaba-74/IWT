@@ -1,0 +1,18 @@
+Experiment 19: Student Portal Interface Using Bootstrap Components and Grid System
+Topic Area: Bootstrap Components & Responsive Layout
+
+AIM:
+Build a student portal interface using a Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+CONCEPT:
+Bootstrap combines responsive grid columns with prebuilt UI components such as a collapsible navbar, styled cards, form controls, and themed buttons, supported by Bootstrap's JavaScript bundle for mobile menu toggling.
+
+PROCEDURE:
+
+1. Save the student portal code as practical19.html and open it in a web browser with internet access to load Bootstrap CSS and JS.
+2. Check the dark MyCollege navbar and resize the browser window to test the collapsible hamburger toggle button on smaller viewports.
+3. Inspect the two-column grid featuring the HTML & CSS and C Programming course cards on the left and the Ask a Doubt form card on the right.
+4. Enter a name, choose a subject, and click Send to verify required-field validation and the confirmation alert.
+
+NOTES & EXPECTED RESULT:
+The browser renders the Simple Student Portal with a responsive navigation bar, two subject cards with primary and outline buttons, and an Ask a Doubt form card arranged in a two-column Bootstrap grid. Expected result: The navbar collapses into a toggle menu on narrow screens, cards align side by side on medium and larger screens, and submitting the form triggers the Submitted! alert.

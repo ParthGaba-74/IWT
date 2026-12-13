@@ -1,0 +1,18 @@
+Experiment 10: Accessible Student Portal Webpage Using Semantic HTML5 and ARIA Attributes
+Topic Area: Web Accessibility
+
+AIM:
+Improve a student portal webpage using semantic HTML5 elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and accessibility attributes.
+
+CONCEPT:
+Accessible web pages use clear focus outlines for keyboard navigation, descriptive alt text on images, labeled form fields with for and id attributes, scope attributes on table headers, and live region roles or aria-live attributes so assistive technologies announce status updates clearly.
+
+PROCEDURE:
+
+1. Save the accessible student portal code as practical10.html and open it in a web browser.
+2. Press the Tab key to move through navigation links, buttons, and form controls and observe the focus outlines.
+3. Check the dashboard image and alternative text, then click Download Admit Card to observe the status message.
+4. Select an issue, fill in the labeled College Email and Message fields, and submit the form to verify the updated status message and form reset.
+
+NOTES & EXPECTED RESULT:
+The browser renders the Student Portal with visible keyboard focus styling, an image with alternative text, properly linked labels and form controls, table column headers, and accessible status feedback. Expected result: Tab navigation highlights focused elements clearly, clicking Download Admit Card shows Admit card downloaded!, and submitting the Help Desk form resets the inputs and announces Request submitted!

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Animation Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      text-align: center;
+      margin: 20px;
+    }
+
+    /* 1. KEYFRAME ANIMATION */
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: red;
+      color: white;
+      padding: 4px 10px;
+      border-radius: 10px;
+      font-size: 12px;
+      animation: bounce 1.2s infinite;
+    }
+
+    /* 2. CARD WITH TRANSITION & TRANSFORM */
+    .card {
+      background-color: white;
+      border: 1px solid #ccc;
+      width: 240px;
+      padding: 15px;
+      margin: 20px auto;
+      border-radius: 6px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    /* 3. IMAGE WITH ZOOM & ROTATE */
+    img {
+      width: 100%;
+      border-radius: 4px;
+      transition: transform 0.3s;
+    }
+
+    img:hover {
+      transform: scale(1.08) rotate(2deg);
+    }
+
+    /* 4. BUTTON WITH HOVER SCALE */
+    button {
+      background-color: #1a3e72;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background-color: #2563eb;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Tech Club</h1>
+  <span class="badge">NEW EVENT</span>
+
+  <div class="card">
+    <img src="https://picsum.photos/300/180" alt="Event image">
+    <h2>Web Workshop</h2>
+    <p>Hover over the image, card, and button to see animations.</p>
+    <button>Join Now</button>
+  </div>
+
+</body>
+</html>

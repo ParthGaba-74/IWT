@@ -1,0 +1,18 @@
+Experiment 01: Client–Server Architecture and HTTP Requests / Responses
+Topic Area: HTTP & Network
+
+AIM:
+Observe an HTTP GET request and response in browser Developer Tools using a basic client-server webpage.
+
+CONCEPT:
+The browser (client) uses `fetch()` to send an HTTP GET request to a remote server, and renders the returned JSON response inside `<pre id="result">`.
+
+PROCEDURE:
+
+1. Save the code as `index.html` and open it in a browser.
+2. Press `F12` and open the **Network** tab.
+3. Click **Load User Details (Send HTTP GET Request)** and select the `1` request in the Network list.
+4. Check the request method (`GET`), URL, status code, headers, and response body.
+
+NOTES & EXPECTED RESULT:
+The browser sends a `GET` request over HTTP/HTTPS to `jsonplaceholder.typicode.com`. Expected result: Status `200 OK` appears in DevTools, and the raw JSON user data displays inside `#result` on the page.

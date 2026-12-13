@@ -1,0 +1,26 @@
+Experiment 08: Online College Course Webpage Using Meta Tags, Favicon, and Semantic SEO Structure
+Topic Area: HTML5 Metadata & Basic SEO
+
+AIM:
+Prepare an online college course webpage using suitable metadata, favicon links, page title, semantic elements, headings, and basic SEO structure.
+
+CONCEPT:
+Search engines and browsers rely on a clear document title, canonical link, favicon links, heading hierarchy, and semantic landmarks like header, nav, main, section, article, aside, and footer to understand page topic, canonical URL, tab icon, and content structure.
+
+PROCEDURE:
+
+1. Save the online course webpage code as practical8.html and open it in a web browser.
+
+
+2. Check the browser tab title, favicon link declarations, and canonical URL link in the head section.
+
+
+3. Click the navigation links for Overview, Syllabus, Instructor, and Enroll to move between sections.
+
+
+4. Review the syllabus modules, quick facts list, instructor details, admissions email link, and footer.
+
+
+
+NOTES & EXPECTED RESULT:
+The browser renders the Northwood College Online course page with navigation links, course overview, three syllabus modules, quick facts, instructor information, enrollment contact link, and footer. Expected result: The page title, section headings, navigation jumps, lists, and contact link display cleanly in the browser.

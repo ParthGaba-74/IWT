@@ -1,0 +1,26 @@
+Experiment 06: Student Registration Portal Using HTML5 Form Controls
+Topic Area: HTML5 Forms
+
+AIM:
+Create an HTML5 student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+CONCEPT:
+HTML5 forms group related inputs using fieldset and legend elements with associated labels, collecting single-line text and email input, masked password input, mutually exclusive radio button choices, multiple-selection or confirmation checkboxes, select dropdown options, multi-line textarea notes, and submit or reset buttons.
+
+PROCEDURE:
+
+1. Save the student registration form code as practical6.html and open it in a web browser.
+
+
+2. Enter a full name, email address, and password, then select a gender radio button.
+
+
+3. Choose a department from the dropdown list, select desired facility checkboxes, enter optional notes in the text area, and check the accuracy confirmation box.
+
+
+4. Test the Clear Form button to reset fields and test the Submit Registration button to check required-field validation and form submission.
+
+
+
+NOTES & EXPECTED RESULT:
+The browser renders the Student Registration Portal divided into Personal & Account Details and Academic Preferences sections with all requested form controls and action buttons. Expected result: Required fields prompt when incomplete, Library Membership starts checked by default, Clear Form resets inputs, and Submit Registration attempts to post the form data.

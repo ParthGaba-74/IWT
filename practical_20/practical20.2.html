@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City College</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 20px; background: #f4f6f9; }
+    header { background: #1a3e72; color: #fff; padding: 12px; text-align: center; }
+    nav { display: flex; justify-content: center; gap: 16px; background: #e2e8f0; padding: 10px; margin-bottom: 16px; }
+    nav a { color: #1a3e72; font-weight: bold; text-decoration: none; }
+    .cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+    .box { background: #fff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 12px; width: 240px; }
+    .box h2 { margin-top: 0; font-size: 18px; color: #1a3e72; }
+    .box img { max-width: 100%; height: auto; border-radius: 4px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>City College</h1>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#courses">Courses</a>
+    <a href="#admissions">Admissions</a>
+  </nav>
+
+  <div class="cards">
+    <section id="courses" class="box">
+      <h2>Courses</h2>
+      <p>BCA and B.Sc IT</p>
+      <img src="campus.jpg" alt="City College main campus building">
+    </section>
+
+    <section id="admissions" class="box">
+      <h2>Admissions</h2>
+      <p>Open for 2026 batch.</p>
+    </section>
+  </div>
+
+</body>
+</html>

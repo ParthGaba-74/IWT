@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Card Layout</title>
+  <style>
+    /* Apply border-box globally so width and height include padding and border */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      margin: 20px;
+    }
+
+    .card {
+      width: 280px;
+      height: 360px;
+      background-color: #ffffff;
+      border: 2px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 16px;
+      margin: 12px;
+      display: inline-block;
+      vertical-align: top;
+    }
+
+    .card-banner {
+      width: 100%;
+      height: 110px;
+      background-color: #1a3e72;
+      color: #ffffff;
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 4px;
+    }
+
+    .card h2 {
+      font-size: 18px;
+      margin: 0 0 8px 0;
+      color: #1e293b;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #475569;
+      margin: 0 0 12px 0;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      color: #0f5132;
+      background-color: #d1e7dd;
+      padding: 6px 10px;
+      margin-bottom: 12px;
+      border: 1px solid #badbcc;
+    }
+
+    .btn {
+      width: 100%;
+      height: 38px;
+      background-color: #1a3e72;
+      color: #ffffff;
+      border: none;
+      border-radius: 4px;
+      padding: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="card-banner">
+      <h3>Web Hosting Pro</h3>
+    </div>
+    <h2>Cloud Hosting Plan</h2>
+    <p>Fast SSD storage, free SSL certificate, and 24/7 support.</p>
+    <div class="price">&#8377;499 / month</div>
+    <button class="btn">Select Plan</button>
+  </div>
+
+  <div class="card">
+    <div class="card-banner">
+      <h3>UI Design Kit</h3>
+    </div>
+    <h2>Starter Design Pack</h2>
+    <p>Clean components, icons, and responsive page templates.</p>
+    <div class="price">&#8377;799</div>
+    <button class="btn">Buy Now</button>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,18 @@
+Experiment 13: Product Card Layout Using CSS Box Model and Box-Sizing
+Topic Area: CSS3 Box Model
+
+AIM:
+Design a product and service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+CONCEPT:
+The CSS box model treats every element as a box made of content, padding, border, and margin, while setting box-sizing to border-box keeps width and height calculations inclusive of padding and border so card dimensions stay predictable.
+
+PROCEDURE:
+
+1. Save the product card layout code as practical13.html and open it in a web browser.
+2. Inspect the two cards side by side to observe their fixed width and height, rounded borders, internal padding, and outer margins.
+3. Check the banner header, description text, highlighted price box, and full-width action button inside each card.
+4. Hover over the action buttons to confirm pointer cursor behavior on the page.
+
+NOTES & EXPECTED RESULT:
+The browser renders two aligned cards for Cloud Hosting Plan and Starter Design Pack on a light background with border-box sizing applied globally. Expected result: Both cards maintain uniform dimensions, spacing, borders, price badges, and buttons without unexpected width or height overflow.

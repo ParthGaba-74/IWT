@@ -1,0 +1,21 @@
+Experiment 24: Responsive Mini Project Integrating HTML5, CSS3, Bootstrap, Testing, Optimization, and Deployment
+Topic Area: Integrated Web Development Mini Project
+
+AIM:
+Develop and deploy a complete responsive website combining HTML5 semantic structure, CSS3 styling and animations, Bootstrap layout components, testing and validation, performance optimization, and static site deployment.
+
+CONCEPT:
+A complete web project brings together semantic HTML5 landmarks and validated forms, Bootstrap grids, navigation, cards, and utilities, custom CSS3 styling, hover transitions, and media queries, browser developer tools and standards validation, responsive image and layout optimization, and static hosting on GitHub Pages.
+
+PROCEDURE:
+
+Save the mini project code below as index.html and open it in a web browser with internet access to load Bootstrap CSS and JavaScript.
+
+Test the responsive navbar, hero call-to-action, three-column topic cards, interactive study checklist form, and smooth section navigation across desktop and mobile viewports.
+
+Open Browser Developer Tools to inspect layout alignment, check responsive image sizing, verify keyboard focus states, and validate the markup and CSS.
+
+Push index.html to a public GitHub repository and enable GitHub Pages on the main branch root to deploy the live site.
+
+NOTES & EXPECTED RESULT:
+The browser renders a complete responsive study hub combining Bootstrap components and custom CSS3 polish with navigation links, subject cards, a status feedback form, and clear structure. Expected result: The layout adapts cleanly across screen sizes, interactive form feedback updates smoothly, validation checks pass, and the site publishes live on GitHub Pages.

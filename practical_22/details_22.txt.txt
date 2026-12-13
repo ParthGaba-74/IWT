@@ -1,0 +1,18 @@
+Experiment 22: Static Website Deployment Using HTML5 and CSS3 on GitHub Pages
+Topic Area: Static Website Hosting & Deployment
+
+AIM:
+Build and deploy a responsive static website using HTML5 and CSS3 on GitHub Pages.
+
+CONCEPT:
+Static websites built with semantic HTML5 structure and CSS3 layout rules such as Flexbox cards and anchor navigation can be hosted directly from a GitHub repository using GitHub Pages without a backend server.
+
+PROCEDURE:
+
+1. Save the static website code as practical22.html (or index.html at the repository root for GitHub Pages) and open it in a browser to preview the layout.
+2. Check the header, navigation links for About, Services, and Contact, and the About Us and Our Services card sections.
+3. Note that the provided practical22.html snippet cuts off mid-card inside Our Services, so complete the remaining service card and contact/footer sections before publishing.
+4. Push the files to a GitHub repository and enable GitHub Pages on the main branch root to view the live site.
+
+NOTES & EXPECTED RESULT:
+The browser renders the TechSpark Web Studio static page with a slate header, navigation bar, About Us section, and Flexbox service cards. Expected result: Once completed and published on GitHub Pages, the static site loads cleanly with working section navigation and responsive card wrapping.

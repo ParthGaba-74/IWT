@@ -1,0 +1,18 @@
+Experiment 02: Personal Profile Webpage Using HTML5 Structure and Formatting
+Topic Area: HTML5 Fundamentals
+
+AIM:
+Create a basic HTML5 personal profile webpage demonstrating HTML5 document structure, headings, paragraphs, text formatting tags, and hyperlinks.
+
+CONCEPT:
+HTML5 documents use DOCTYPE, html, head, and body elements to structure content, along with h1 and h2 headings, p paragraphs, formatting tags like b, i, mark, and small, horizontal rules, and anchor tags for section links and external or contact links.
+
+PROCEDURE:
+
+1. Save the HTML5 profile code as practical2.html and open it in a web browser.
+2. Check the heading hierarchy and paragraph text formatting in the rendered page.
+3. Click the navigation links for About, Hobbies, and Contact to jump to each section.
+4. Test the GitHub link and the contact link in the Contact section.
+
+NOTES & EXPECTED RESULT:
+The browser renders a basic personal profile page for Parth Gaba divided into About Me, My Hobbies, and Contact sections. Expected result: Headings, paragraphs, formatted text, horizontal rules, and anchor links display properly and jump to the matching sections when clicked.

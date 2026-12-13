@@ -1,0 +1,18 @@
+Experiment 15: Responsive News Portal Using Viewport Units, Relative Units, and Media Queries
+Topic Area: Responsive Web Design
+
+AIM:
+Create a responsive news portal webpage that adapts across mobile phones, tablets, and desktops using viewport units, relative units, breakpoints, and media queries.
+
+CONCEPT:
+Responsive web design combines viewport units like vw and vh, relative units like rem, em, and percentages, and CSS media query breakpoints to scale spacing and typography and reorganize layouts from a single-column mobile view to multi-column tablet and desktop grids.
+
+PROCEDURE:
+
+1. Save the news portal code as practical15.html and open it in a web browser.
+2. View the page at narrow mobile width to check the stacked featured story, single-column articles, and trending sidebar.
+3. Resize the browser window past 600px to see the articles arrange into a two-column grid and the header heading scale up.
+4. Resize the window to 992px or wider to observe the full-width featured banner above a main news column and sidebar layout.
+
+NOTES & EXPECTED RESULT:
+The browser renders the Daily Pulse News portal with a featured story, four news articles, a Trending sidebar, and responsive sizing across screen sizes. Expected result: Layout columns, spacing, and heading sizes adjust smoothly across mobile, tablet, and desktop breakpoints without horizontal overflow.

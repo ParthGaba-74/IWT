@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Profile</title>
+  <style>
+    /* Inheritance: font passes to everything inside body */
+    body {
+      font-family: Arial, sans-serif;
+      color: black;
+    }
+
+    /* Element selector */
+    p {
+      color: gray;
+    }
+
+    /* Class selector */
+    .blue-text {
+      color: blue;
+    }
+
+    /* ID selector (wins over class and element) */
+    #main-title {
+      color: darkblue;
+    }
+
+    #special {
+      color: red;
+    }
+
+    /* Attribute selector */
+    a{
+      color: green;
+    }
+
+    /* Combined selector (descendant) */
+    div p {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="main-title">Aarav Sharma</h1>
+
+  <div>
+    <p>Element selector (bold gray text)</p>
+    <p class="blue-text">Class selector (blue text)</p>
+    <p id="special" class="blue-text">ID overrides Class (red text)</p>
+  </div>
+
+  <a href="https://github.com">My GitHub</a>
+
+</body>
+</html>

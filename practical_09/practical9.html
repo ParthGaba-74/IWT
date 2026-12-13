@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f6f9; margin: 20px; }
+    header, section, footer { background: #fff; border: 1px solid #ccc; padding: 12px; margin-bottom: 12px; }
+    h1, h2 { color: #1a3e72; margin-top: 0; }
+    nav a { color: #1a3e72; font-weight: bold; text-decoration: none; margin-right: 10px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ccc; padding: 6px; text-align: left; }
+    input, select, textarea { width: 100%; max-width: 300px; padding: 5px; }
+    button { background: #1a3e72; color: #fff; border: none; padding: 6px 12px; cursor: pointer; }
+    #msg { color: green; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Student Portal</h1>
+    <nav>
+      <a href="#info">Dashboard</a>
+      <a href="#courses">Courses</a>
+      <a href="#help">Help Desk</a>
+    </nav>
+  </header>
+
+  <section id="info">
+    <h2>Welcome, Aarav Mehta</h2>
+    <p>Attendance: <b>88%</b> | Fee Status: <b>Paid</b></p>
+    <button type="button" onclick="document.getElementById('msg').innerHTML='Admit card downloaded!'">Download Admit Card</button>
+    <p id="msg"></p>
+  </section>
+
+  <section id="courses">
+    <h2>Courses</h2>
+    <table>
+      <tr><th>Code</th><th>Subject</th></tr>
+      <tr><td>CS201</td><td>Data Structures</td></tr>
+      <tr><td>CS204</td><td>Web Technologies</td></tr>
+    </table>
+  </section>
+
+  <section id="help">
+    <h2>Help Desk</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('msg').innerHTML='Request submitted!'; this.reset();">
+      <p>
+        <select required>
+          <option value="">Select Issue</option>
+          <option>Leave</option>
+          <option>Certificate</option>
+        </select>
+      </p>
+      <p><input type="email" placeholder="College Email" required></p>
+      <p><textarea rows="2" placeholder="Message" required></textarea></p>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <small>Northwood College Portal</small>
+  </footer>
+
+</body>
+</html>

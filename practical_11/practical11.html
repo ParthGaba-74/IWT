@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Basic CSS Demo</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    h2 {
+      color: #1a3e72;
+      font-family: Georgia, serif;
+      text-transform: uppercase;
+    }
+
+    .note {
+      font-size: 1.1em;
+      font-style: italic;
+      letter-spacing: 1px;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="top">
+    <!-- Inline CSS -->
+    <h1 style="margin: 0; font-size: 1.8rem;">My Styled Page</h1>
+    <p>Using Inline, Internal, and External CSS</p>
+  </header>
+
+  <section class="box">
+    <h2>Typography &amp; Colors</h2>
+    <p class="note">This text uses internal CSS (em unit, italic, green).</p>
+    <p style="color: red; font-weight: bold; text-decoration: underline;">
+      This text uses inline CSS (red, bold, underlined).
+    </p>
+  </section>
+
+</body>
+</html>

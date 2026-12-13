@@ -1,0 +1,18 @@
+Experiment 21: Cross-Browser Testing, Compatibility Fixes, and Resource Optimization
+Topic Area: Cross-Browser Testing & Performance Optimization
+
+AIM:
+Test a webpage across browsers and screen sizes, identify compatibility and layout issues, and optimize its markup, styles, and media resources for better rendering and loading performance.
+
+CONCEPT:
+Cross-browser testing and performance optimization ensure consistent layout across viewports and browsers by fixing invalid CSS values, broken anchor targets, missing viewport metadata, and unscaled images while using responsive flex layout, clean headings, and properly sized media.
+
+PROCEDURE:
+
+1. Open the unoptimized webpage in a browser and resize the viewport to check alignment, navigation links, card layout, and image scaling.
+2. Identify issues in the initial version, including missing viewport and charset tags, typos in CSS alignment properties, a broken Admissions link target, mismatched heading tags, missing image alt text, and unstyled card wrapping.
+3. Apply the updated markup and styles with responsive viewport settings, valid Flexbox card alignment, matching anchor IDs, alternative image text, and responsive image sizing.
+4. Re-test the optimized webpage across screen sizes and check how the image and layout load and adapt.
+
+NOTES & EXPECTED RESULT:
+Comparing the initial page against the optimized version shows fixes for broken navigation, invalid CSS declarations, mismatched tags, missing alt text, and unaligned cards, along with responsive image sizing and flex wrapping. Expected result: Navigation links jump cleanly, cards wrap and align across screen sizes, and the image scales properly inside its card.

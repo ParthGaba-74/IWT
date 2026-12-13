@@ -1,0 +1,18 @@
+Experiment 12: Student Profile Webpage Demonstrating CSS Selectors, Specificity, and Inheritance
+Topic Area: CSS3 Selectors & Cascade
+
+AIM:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with CSS specificity and inheritance.
+
+CONCEPT:
+CSS determines which styles apply through inheritance from parent elements like body and through selector specificity, where ID selectors override class selectors, class selectors override element selectors, and combined descendant selectors target nested elements.
+
+PROCEDURE:
+
+1. Save the student profile code as practical12.html and open it in a web browser.
+2. Observe how the Arial font family set on body is inherited across the heading, paragraphs, and link.
+3. Compare the three paragraphs inside the div to see how element, class, ID, and descendant selectors apply different text colors and bold weight.
+4. Check the GitHub link styling and note that the CSS rule targets anchor tags cleanly.
+
+NOTES & EXPECTED RESULT:
+The browser renders the student profile for Aarav Sharma with a dark blue heading, bold gray text for the element-selected paragraph, bold blue text for the class-selected paragraph, bold red text where the ID selector overrides the class selector, and a green link. Expected result: Inheritance and CSS specificity rules visibly determine the final color and font styling of every element on the page.

@@ -1,0 +1,18 @@
+Experiment 09: Student Portal Webpage Using Basic UI/UX Principles
+Topic Area: UI/UX & Interactive Web Design
+
+AIM:
+Create a college student portal webpage with an organized navigation menu, structured content sections, buttons, forms, and feedback messages using basic UI/UX principles.
+
+CONCEPT:
+Consistent color themes, card-style content sections, clear typography, straightforward navigation links, and immediate visual feedback messages improve usability and help users complete actions smoothly without confusion.
+
+PROCEDURE:
+
+1. Save the student portal code as practical9.html and open it in a web browser.
+2. Click the navigation links for Dashboard, Courses, and Help Desk to jump to each section.
+3. Click the Download Admit Card button to observe the green confirmation message.
+4. Select an issue, enter an email and message in the Help Desk form, and click Submit to verify the form resets and displays feedback.
+
+NOTES & EXPECTED RESULT:
+The browser renders a clean Student Portal with a navy-and-white color scheme, sectioned cards for Dashboard, Courses, and Help Desk, and interactive feedback messages. Expected result: Clicking Download Admit Card displays Admit card downloaded! and submitting the Help Desk form resets the inputs and shows Request submitted! in green.

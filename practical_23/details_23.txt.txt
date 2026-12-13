@@ -1,0 +1,23 @@
+ness of a Deployed Website
+Topic Area: Website Maintenance, QA & Accessibility
+
+AIM:
+Perform maintenance on a deployed website by updating page content, checking and fixing broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across screen sizes.
+
+CONCEPT:
+Ongoing website maintenance keeps live content accurate, ensures internal and external links resolve properly, confirms standards compliance through HTML and CSS validation, and checks keyboard focus, labels, and responsive layouts across viewports.
+
+PROCEDURE:
+
+Save the updated webpage code below as practical23.html and open it in a web browser.
+
+Check updated content sections, click all navigation and resource links to confirm none are broken, and test keyboard navigation with the Tab key.
+
+Resize the browser window from mobile width to desktop width to verify responsive layout behavior and clean spacing.
+
+Run the HTML and CSS through standard validators to confirm there are no markup or stylesheet errors.
+
+NOTES & EXPECTED RESULT:
+The browser renders the maintained college webpage with updated content, working links, clear focus styling, and a responsive layout across screen sizes. Expected result: All navigation links work without broken targets, form labels and focus outlines behave accessibly, layout columns adapt smoothly across viewports, and the code passes HTML and CSS validation.
+
+HTML

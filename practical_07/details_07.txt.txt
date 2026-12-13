@@ -1,0 +1,18 @@
+Experiment 07: Student Registration Form With HTML5 Built-In Validation
+Topic Area: HTML5 Form Validation
+
+AIM:
+Enhance a student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and related input attributes.
+
+CONCEPT:
+HTML5 performs built-in client-side form validation before submission using attributes such as required for mandatory fields, minlength and maxlength for character limits, min and max for numeric ranges, pattern and title for regular-expression rules and guidance, and type="email" or type="tel" for specialized input constraints.
+
+PROCEDURE:
+
+1. Save the form validation code as practical7.html and open it in a web browser.
+2. Click Submit with empty fields or invalid values such as a short name, out-of-range age, non-10-digit phone number, or invalid email to observe browser validation prompts.
+3. Enter valid values for name, age, 10-digit phone number, email, password, gender, department, optional facilities or notes, and check the confirmation box.
+4. Click Submit to verify valid submission and click Reset to clear the form inputs.
+
+NOTES & EXPECTED RESULT:
+The browser renders the Student Registration Form with native HTML5 validation rules applied across its inputs. Expected result: Invalid or missing required fields block submission with validation messages, while valid inputs pass checks and allow the form to submit or reset cleanly.

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTTP GET Request Demo</title>
+</head>
+<body>
+  <h2>Client-Server HTTP GET Demo</h2>
+  <p>Open DevTools (F12 &gt; Network tab) and click the button.</p>
+  <button onclick="loadData()">Load User Details (Send HTTP GET Request)</button>
+  <pre id="result">Waiting...</pre>
+
+  <script>
+    function loadData() {
+      document.getElementById("result").textContent = "Loading...";
+      fetch("https://jsonplaceholder.typicode.com/users/1")
+        .then(res => res.text())
+        .then(data => {
+          document.getElementById("result").textContent = data;
+        })
+        .catch(err => {
+          document.getElementById("result").textContent = "Error: " + err;
+        });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+Experiment 18: Campus Library Webpage Using Bootstrap Grid System and Utility Classes
+Topic Area: Bootstrap Grid & Utilities
+
+AIM:
+Develop a responsive webpage layout using the Bootstrap grid system and utility classes.
+
+CONCEPT:
+Bootstrap arranges content inside responsive containers, rows with gutter spacing, and breakpoint-aware columns such as col-12 and col-md-3 or col-md-6, while utility classes control spacing, colors, borders, typography, flexbox alignment, and button or badge styling without custom layout CSS.
+
+PROCEDURE:
+
+1. Save the Bootstrap layout code as practical18.html and open it in a web browser with internet access to load the Bootstrap stylesheet.
+2. Check the dark header bar with the Central Library heading and Open Now badge, the three-column main section, and the footer.
+3. Resize the browser window to observe how the left sidebar, New Arrivals center card, and right Timings card stack on smaller screens and align across a 12-column row on medium and larger screens.
+4. Inspect the Sections list, Reserve a Book button, and library hours inside each card.
+
+NOTES & EXPECTED RESULT:
+The browser renders the Campus Library Hub layout using Bootstrap classes for spacing, colors, borders, flexbox header alignment, and a responsive three-part grid. Expected result: Columns stack cleanly on small viewports and form a 3-6-3 column layout on medium and wider screens with consistent card heights and styling.

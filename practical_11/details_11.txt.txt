@@ -1,0 +1,18 @@
+Experiment 11: Webpage Styling With Inline, Internal, and External CSS
+Topic Area: CSS3 Fundamentals
+
+AIM:
+Create a webpage and style it using inline, internal, and external CSS demonstrating selectors, colors, units, typography, and basic text styling.
+
+CONCEPT:
+CSS can be applied through inline style attributes, internal style blocks, and external stylesheets using element, class, and ID selectors along with color values, relative and percentage units like em, rem, and percent, font families, font weights, letter spacing, and text decorations.
+
+PROCEDURE:
+
+1. Save the HTML code as practical11.html and the stylesheet as style.css in the same folder, then open practical11.html in a web browser.
+2. Inspect the header, section box, heading, and paragraphs to see how inline, internal, and external rules apply.
+3. Check the colors, font families, spacing, and text styling across the page elements.
+4. Note that practical11.html links to style.css while the attached stylesheet is named style11.css, so rename or match the filename if testing external styles directly.
+
+NOTES & EXPECTED RESULT:
+The browser renders the styled page with a dark blue header banner, a white content box, uppercase serif headings, and styled paragraphs using inline, internal, and external CSS rules. Expected result: Selectors, colors, units, and text formatting display as defined once the linked stylesheet file name matches.

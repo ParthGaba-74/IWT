@@ -1,0 +1,18 @@
+Experiment 17: Tech Club Webpage Using CSS Transforms, Transitions, and Keyframe Animations
+Topic Area: CSS3 Transforms, Transitions & Animations
+
+AIM:
+Develop a webpage applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and interface badges.
+
+CONCEPT:
+CSS transforms modify element position, scale, and rotation using functions like translateY, scale, and rotate; CSS transitions smoothly animate property changes over a set duration on hover; and @keyframes animations run continuous multi-step motion loops such as a bouncing badge.
+
+PROCEDURE:
+
+1. Save the CSS animation demo code as practical17.html and open it in a web browser.
+2. Observe the red NEW EVENT badge continuously bouncing vertically via the bounce keyframe animation.
+3. Hover the mouse pointer over the card container to watch it lift smoothly upward.
+4. Hover over the event image and the Join Now button to observe the image zoom-and-rotate effect and the button color shift and scale effect.
+
+NOTES & EXPECTED RESULT:
+The browser renders the Tech Club page featuring an animated NEW EVENT badge and a Web Workshop card with an image, description, and Join Now button. Expected result: The badge bounces continuously, the card lifts on hover, the image zooms and tilts slightly on hover, and the button enlarges and brightens smoothly on hover.

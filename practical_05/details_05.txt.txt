@@ -1,0 +1,18 @@
+Experiment 05: College Event Webpage Using HTML5 Images, Audio, and Video
+Topic Area: HTML5 Multimedia
+
+AIM:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+CONCEPT:
+HTML5 provides dedicated multimedia elements and attributes to embed visual and media content cleanly: figure and figcaption with img using src, alt, width, height, and loading attributes for images; audio with controls, preload, loop, and source elements for sound; and video with controls, width, height, poster, preload, source, and track elements for video playback and captions.
+
+PROCEDURE:
+
+1. Save the college event webpage code as practical5.html and open it in a web browser.
+2. Click the navigation links for Highlights, Audio Preview, Promo Video, and Register to jump between sections.
+3. Check the event image and caption, test the audio player controls, and test the video player controls and poster image.
+4. Click the registration email link to verify the mailto link behavior.
+
+NOTES & EXPECTED RESULT:
+The browser renders the Annual College Fest 2026 page with navigation links, an Event Highlights figure and caption, an audio preview player, a promo video player with caption support, and a registration section. Expected result: The page structure, navigation links, and media controls render properly, while linked image, audio, video, and caption files play or display once placed alongside the HTML file.

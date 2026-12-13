@@ -1,0 +1,18 @@
+Experiment 03: Computer Science & Engineering Department Webpage Using Semantic HTML5
+Topic Area: Semantic HTML5
+
+AIM:
+Build a department webpage using semantic HTML5 elements to structure page headers, navigation, sections, articles, and footers.
+
+CONCEPT:
+Semantic HTML5 elements give structural meaning to different parts of a webpage, including header for top headings and navigation links inside nav, section for grouping related topics, article for standalone news or announcements, and footer for closing information.
+
+PROCEDURE:
+
+1. Save the department webpage code as practical3.html and open it in a web browser.
+2. Check the top header, navigation links, About CSE section, Latest News article, notices link, and footer.
+3. Click the About and News navigation links to jump to their respective sections.
+4. Inspect the rendered layout and text formatting on the page.
+
+NOTES & EXPECTED RESULT:
+The browser displays a CSE Department webpage organized with semantic HTML5 tags covering About CSE, Latest News with Hackathon 2026, Notices, and the footer. Expected result: Headings, navigation links, formatted text, and layout sections render cleanly in the browser.

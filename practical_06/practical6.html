@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Student Registration Portal</title>
+</head>
+<body>
+
+  <header>
+    <h1>Student Registration Portal</h1>
+    <p>Complete the form below to create your student account and register for admission.</p>
+  </header>
+
+  <hr>
+
+  <main>
+    <form action="/submit-registration" method="post">
+      <fieldset>
+        <legend>Personal &amp; Account Details</legend>
+
+        <p>
+          <label for="full-name">Full Name:</label><br>
+          <input
+            type="text"
+            id="full-name"
+            name="full_name"
+            placeholder="Enter your full name"
+            required
+          >
+        </p>
+
+        <p>
+          <label for="student-email">College / Personal Email:</label><br>
+          <input
+            type="email"
+            id="student-email"
+            name="email"
+            placeholder="student@example.edu"
+            required
+          >
+        </p>
+
+        <p>
+          <label for="portal-password">Create Password:</label><br>
+          <input
+            type="password"
+            id="portal-password"
+            name="password"
+            minlength="8"
+            placeholder="At least 8 characters"
+            required
+          >
+        </p>
+
+        <p>
+          Gender:<br>
+          <input type="radio" id="gender-female" name="gender" value="female" required>
+          <label for="gender-female">Female</label>
+
+          <input type="radio" id="gender-male" name="gender" value="male">
+          <label for="gender-male">Male</label>
+
+          <input type="radio" id="gender-other" name="gender" value="other">
+          <label for="gender-other">Other / Prefer not to say</label>
+        </p>
+      </fieldset>
+
+      <br>
+
+      <fieldset>
+        <legend>Academic Preferences</legend>
+
+        <p>
+          <label for="department">Select Department:</label><br>
+          <select id="department" name="department" required>
+            <option value="">-- Choose a department --</option>
+            <option value="cse">Computer Science &amp; Engineering</option>
+            <option value="ece">Electronics &amp; Communication</option>
+            <option value="mech">Mechanical Engineering</option>
+            <option value="physics">Physics</option>
+            <option value="commerce">Commerce &amp; Management</option>
+          </select>
+        </p>
+
+        <p>
+          Facilities &amp; Services Needed:<br>
+          <input type="checkbox" id="facility-hostel" name="facilities" value="hostel">
+          <label for="facility-hostel">Hostel Accommodation</label><br>
+
+          <input type="checkbox" id="facility-transport" name="facilities" value="transport">
+          <label for="facility-transport">Campus Bus Transport</label><br>
+
+          <input type="checkbox" id="facility-library" name="facilities" value="library" checked>
+          <label for="facility-library">Library Membership</label>
+        </p>
+
+        <p>
+          <label for="student-notes">Additional Notes or Medical/Accessibility Info:</label><br>
+          <textarea
+            id="student-notes"
+            name="notes"
+            rows="4"
+            cols="45"
+            placeholder="Write any special requirements or questions here..."
+          ></textarea>
+        </p>
+
+        <p>
+          <input type="checkbox" id="terms-agree" name="terms_agree" value="agreed" required>
+          <label for="terms-agree">I confirm that the information provided is accurate.</label>
+        </p>
+      </fieldset>
+
+      <br>
+
+      <p>
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Clear Form</button>
+      </p>
+    </form>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+Experiment 14: Responsive Food Menu Using CSS Flexbox
+Topic Area: CSS3 Flexbox Layout
+
+AIM:
+Develop a responsive food menu using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+CONCEPT:
+CSS Flexbox arranges items along a main axis and cross axis using display: flex, flex-direction, flex-wrap, justify-content, align-items, align-self, gap, and flex shorthand sizing so cards adapt cleanly across screen widths and keep buttons aligned at the bottom.
+
+PROCEDURE:
+
+1. Save the food menu code as practical14.html and open it in a web browser.
+
+
+2. Inspect the Campus Cafe Menu cards for Paneer Wrap, Cold Coffee, Veg Sandwich, and Masala Fries, checking item titles, prices, descriptions, and Add Item buttons.
+
+
+3. Resize the browser window to observe how flex-wrap and flex sizing reflow the cards across rows and keep card heights consistent.
+
+
+4. Hover over an Add Item button to verify the hover color transition.
+
+
+
+NOTES & EXPECTED RESULT:
+The browser renders the Campus Cafe Menu with Flexbox-aligned cards, price alignment at the top of each card, gap spacing, and bottom-aligned Add Item buttons. Expected result: Cards wrap smoothly as viewport width changes while maintaining uniform alignment and spacing across items.
